@@ -28,17 +28,5 @@ Analyze hospital management data (patients, doctors, appointments, treatments, b
    - Bar Chart (Treatments)
 6. Assembled a comprehensive Dashboard.
 
-## Key Results
-- Total patients: [الرقم اللي طلع]
-- Total doctors: 10
-- Total Revenue: [الرقم اللي طلع]
-- Appointments show distribution across different dates.
-- Doctors are distributed across specializations.
-
-## Files
-- `Data/` – 5 CSV files.
-- `PowerBI/` – Power BI file (.pbix).
-- `Screenshots/` – Images of all visualizations.
-
 ## Author
 Sarah Fayez – Medical Student & Data Analyst
